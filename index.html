@@ -57,15 +57,17 @@ h1,h2,h3,p{margin:0}h1,h2,h3,.metric strong,.dayletter{font-weight:800;letter-sp
 .resetbar{display:flex;justify-content:flex-end;margin:0 0 12px}@media print{.resetbar{display:none}}
 .utility{gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-left:auto}
 @media screen and (max-width:600px){.utility{width:100%;margin:0;flex-wrap:nowrap}.utility .btn{flex:1;min-height:46px;font-size:14px;padding:8px}}
+.hero{padding-top:72px}.hero .utility{position:absolute;top:16px;right:16px;width:auto;margin:0;display:flex;gap:6px;z-index:1}.hero .utility .btn{flex:none;min-height:36px;font-size:12px;padding:6px 12px;background:#ffffff1a;border-color:#ffffff40;color:#fff}@media screen and (max-width:600px){.hero{padding-top:26px}.hero .utility{flex-direction:column;align-items:stretch}}
+@media print{.hero .utility{display:none}}
 </style>
 </head>
 <body>
 <main class="wrap">
-<header class="hero">
+<header class="hero"><div class="utility"><button class="btn" id="allReset">처음 상태로 초기화</button><button class="btn" id="printBtn">인쇄 / PDF 저장</button></div>
 <div class="hero-copy"><h1>이정은<br>근력 플래너</h1><p>복싱 후 전신 균형과 체형 개선을 위한 상·하체 순환 루틴</p></div>
 <div class="hero-aside"><div class="metric"><strong>60분</strong><span>복싱 먼저</span></div><div class="metric"><strong>주 4회</strong><span>상체 · 하체</span></div><div class="metric"><strong>3–5개</strong><span>하루 종목</span></div><div class="metric"><strong>4주</strong><span>훈련 주기</span></div></div>
 </header>
-<div class="toolbar"><div class="segmented" role="tablist" aria-label="운동 모드"><button id="presetMode" role="tab" aria-selected="true">4주 추천 루틴</button><button id="customMode" role="tab" aria-selected="false">내가 직접 선택</button><button id="libMode" role="tab" aria-selected="false">운동 목록</button></div><div class="utility"><button class="btn" id="allReset">처음 상태로 초기화</button><button class="btn" id="printBtn">인쇄 / PDF 저장</button></div></div>
+<div class="toolbar"><div class="segmented" role="tablist" aria-label="운동 모드"><button id="presetMode" role="tab" aria-selected="true">4주 추천 루틴</button><button id="customMode" role="tab" aria-selected="false">내가 직접 선택</button><button id="libMode" role="tab" aria-selected="false">운동 목록</button></div></div>
 <div class="startbar"><label for="startDate">1주차 시작일</label><input type="date" id="startDate"><span class="hint" id="startInfo" aria-live="polite"></span></div>
 <div class="weeks" role="tablist" aria-label="주차" id="weekTabs"></div>
 <div id="libPanel" class="days hidden"></div>
